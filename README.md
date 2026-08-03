@@ -24,7 +24,7 @@ The game is staged across **six rounds**. In each round, the target company's va
 
 ## Why it matters
 
-The simulation is designed to make a specific argument tangible: taking a toehold isn't just a smaller, more cautious version of a buyout — it's a tool for surfacing behavioral biases (like overconfidence or deal fever pushed by advisors) and real-world uncertainty (like recession risk) *before* an investor is fully committed to a deal.
+The simulation is designed to make a specific argument tangible: taking a toehold isn't just a smaller, more cautious version of a buyout but it's a tool for surfacing behavioral biases (like overconfidence or deal fever pushed by advisors) and real-world uncertainty (like recession risk) *before* an investor is fully committed to a deal.
 
 ## Project context
 
